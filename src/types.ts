@@ -1,4 +1,4 @@
-export type ScreenId = 'monitoring' | 'analysis' | 'vessel-tracker' | 'alerts';
+export type ScreenId = 'monitoring' | 'analysis' | 'vessel-tracker' | 'alerts' | 'documentation';
 
 export interface Vessel {
   id: string;

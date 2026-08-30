@@ -163,6 +163,22 @@ export const SideNavBar: React.FC<SideNavBarProps> = ({
               </span>
             )}
           </button>
+
+          {/* Documentation Tab */}
+          <button
+            id="nav-tab-documentation"
+            onClick={() => handleNavClick('documentation')}
+            className={`flex items-center gap-3 px-4 py-3 rounded-lg w-full text-left transition-all duration-200 cursor-pointer ${
+              currentScreen === 'documentation'
+                ? 'active-nav text-sky-400 font-medium'
+                : 'text-slate-400 hover:text-slate-200 hover:bg-slate-900 font-medium'
+            }`}
+          >
+            <Layers className={`w-5 h-5 ${currentScreen === 'documentation' ? 'text-sky-400 opacity-90' : 'opacity-60'}`} />
+            <span className="text-sm font-medium">
+              Documentation
+            </span>
+          </button>
         </div>
 
         {/* CTA & Footer Controls */}

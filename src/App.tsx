@@ -7,6 +7,7 @@ import { MonitoringDashboard } from './components/MonitoringDashboard';
 import { SpillAnalysis } from './components/SpillAnalysis';
 import { VesselInvestigation } from './components/VesselInvestigation';
 import { AlertManagement } from './components/AlertManagement';
+import { Documentation } from './components/Documentation';
 import { ReportSpillModal } from './components/ReportSpillModal';
 import { MapSettingsModal } from './components/MapSettingsModal';
 import { ArchiveModal } from './components/ArchiveModal';
@@ -153,6 +154,10 @@ export default function App() {
                 setSelectedIncident(inc);
               }}
             />
+          )}
+
+          {currentScreen === 'documentation' && (
+            <Documentation />
           )}
         </main>
       </div>
