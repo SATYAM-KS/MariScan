@@ -1,0 +1,7 @@
+{
+  "name": "Aquaguard Ops",
+  "description": "Tactical maritime surveillance and environmental intelligence command center for real-time oil spill monitoring, vessel tracking, and anomaly correlation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #020617;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    color: #f8fafc;
+  }
+}
+
+/* Sleek Active Nav & Glows */
+.active-nav {
+  background: rgba(56, 189, 248, 0.1);
+  border-left: 3px solid #38bdf8;
+}
+
+.glow-active {
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.35);
+}
+
+.glow-active-strong {
+  box-shadow: 0 0 20px rgba(14, 165, 233, 0.55);
+}
+
+.glow-alert {
+  box-shadow: 0 0 12px rgba(244, 63, 94, 0.35);
+}
+
+.glow-green {
+  box-shadow: 0 0 10px rgba(16, 185, 129, 0.4);
+}
+
+@keyframes pulse-breathe {
+  0% { opacity: 0.75; transform: scale(0.98); }
+  50% { opacity: 1; transform: scale(1.02); }
+  100% { opacity: 0.75; transform: scale(0.98); }
+}
+
+.animate-pulse-breathe {
+  animation: pulse-breathe 3s infinite ease-in-out;
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(244, 63, 94, 0.7); }
+  70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(244, 63, 94, 0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(244, 63, 94, 0); }
+}
+
+.pulse-warning {
+  animation: pulse-ring 2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}
+
+@keyframes pulse-border {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(244, 63, 94, 0.6); border-color: #f43f5e; }
+  50% { box-shadow: 0 0 0 4px rgba(244, 63, 94, 0); border-color: rgba(244, 63, 94, 0.3); }
+}
+
+.pulse-urgent {
+  animation: pulse-border 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.bg-blur-panel {
+  background-color: rgba(15, 23, 42, 0.88);
+  backdrop-filter: blur(12px);
+}
+
+.glass-panel {
+  background-color: rgba(15, 23, 42, 0.9);
+  backdrop-filter: blur(12px);
+}
+
+.grid-overlay {
+  background-image: radial-gradient(#334155 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.spill-zone {
+  background: radial-gradient(circle, rgba(244, 63, 94, 0.35) 0%, rgba(244, 63, 94, 0.12) 60%, transparent 80%);
+  border: 1px dashed #f43f5e;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
